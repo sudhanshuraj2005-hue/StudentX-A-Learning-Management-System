@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="#F9F9F9">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#06183A"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        android:title="Course Details"
+        android:titleTextColor="@android:color/white" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp">
+
+                <ImageView
+                    android:id="@+id/detailCourseImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true"
+
+                    android:background="@color/black" />
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/detailCourseTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course Title"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Instructor -->
+            <TextView
+                android:id="@+id/detailInstructor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="by Instructor Name"
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Rating & learners -->
+            <TextView
+                android:id="@+id/detailRating"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⭐ 4.7 (1200 learners)"
+                android:textSize="15sp"
+                android:textColor="#FF9800"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/detailCourseDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This course covers all the basics and advanced concepts..."
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Price -->
+            <TextView
+                android:id="@+id/detailCoursePrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="₹499"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#4CAF50"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Enroll Button -->
+    <Button
+        android:id="@+id/btnEnroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enroll Now"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/chip_border"
+        android:textColor="@android:color/white"
+        android:layout_margin="12dp"
+        android:padding="12dp" />
+
+</LinearLayout>

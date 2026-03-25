@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#F0F2F5"> <androidx.cardview.widget.CardView
+    android:layout_width="140dp"
+    android:layout_height="140dp"
+    app:cardCornerRadius="70dp"
+    app:cardElevation="10dp"
+    app:cardBackgroundColor="#FFFFFF"> <ImageView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:src="@drawable/success"
+    android:tint="#27AE60" android:padding="28dp"
+    android:contentDescription="Success Icon" />
+</androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notification Sent!"
+        android:textSize="30sp" android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:textColor="#2C3E50" android:fontFamily="sans-serif-medium"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your message has been successfully delivered and confirmed."
+        android:textSize="16sp"
+        android:textColor="#7F8C8D" android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGoHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:layout_marginTop="50dp" android:text="Go to Home"
+        android:textSize="17sp"
+        app:cornerRadius="8dp" app:backgroundTint="#27AE60"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium" />
+
+</LinearLayout>

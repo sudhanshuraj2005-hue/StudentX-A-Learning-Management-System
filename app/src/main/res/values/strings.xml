@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StudentX</string>
+    <string name="default_web_client_id">1072150056895-nq0rufho3pok2208p2g2rhh0ucu9c9su.apps.googleusercontent.com</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+
+
+        <string name="drawer_open">Open Drawer</string>
+        <string name="drawer_close">Close Drawer</string>
+
+
+
+
+
+
+</resources>

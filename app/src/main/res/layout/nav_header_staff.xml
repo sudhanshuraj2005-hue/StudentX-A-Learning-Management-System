@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="280dp"
+    android:orientation="vertical"
+    android:gravity="bottom|center_horizontal"
+    android:padding="24dp"
+    android:background="#507CDB"
+    android:clipToPadding="false"
+    android:clipChildren="false">
+
+    <!-- Profile Image -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/staffProfileImage"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/ait"
+        android:scaleType="centerCrop"
+        android:contentDescription="Staff Profile Image"
+        android:elevation="4dp"
+        app:shapeAppearanceOverlay="@style/CircleImageView"
+        android:padding="2dp" />
+
+    <!-- Staff Name -->
+    <TextView
+        android:id="@+id/staffName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ravneet Kaur"
+        android:textSize="22sp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:ellipsize="end"
+        android:maxLines="1" />
+
+    <!-- Staff Role -->
+    <TextView
+        android:id="@+id/staffRole"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AIT Staff"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

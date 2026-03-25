@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_aboutAIT"
+
+        android:title="   About AIT"
+        android:icon="@drawable/aitcut" />
+
+    <item
+        android:id="@+id/nav_training"
+        android:title="   Training and Internship"
+        android:icon="@drawable/training" />
+
+    <item
+        android:id="@+id/nav_exam"
+        android:title="   Exams and Quizzes"
+        android:icon="@drawable/exam"/>
+
+    <item
+        android:id="@+id/nav_officialWebsite"
+        android:title="   AIT Affliations"
+        android:icon="@drawable/aitcut" />
+
+
+
+    <!-- Divider -->
+    <item android:title="App Settings">
+        <menu>
+
+            <item
+                android:id="@+id/nav_settings"
+                android:title="   Settings"
+                android:icon="@drawable/settings" />
+            <item
+                android:id="@+id/nav_help"
+                android:title="   Help and Support"
+                android:icon="@drawable/help"/>
+
+            <item
+                android:id="@+id/nav_rate_app"
+                android:title="   Rate App"
+                android:icon="@drawable/rate" />
+
+            <item
+                android:id="@+id/nav_share_app"
+                android:title="   Share App"
+                android:icon="@drawable/share" />
+        </menu>
+    </item>
+
+    <!-- Divider -->
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="   Logout"
+                android:icon="@drawable/logout" />
+
+
+        </menu>
+    </item>
+
+</menu>

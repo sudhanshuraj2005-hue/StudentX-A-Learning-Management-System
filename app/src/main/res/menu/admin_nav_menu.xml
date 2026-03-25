@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main Section -->
+    <item
+        android:id="@+id/nav_home"
+        android:title="   Assign Batch"
+        android:icon="@drawable/ic_home" />
+
+    <item
+        android:id="@+id/nav_manage_mentors"
+        android:title="   View all Batches"
+        android:icon="@drawable/ic_mentor" />
+
+    <item
+        android:id="@+id/nav_manage_admins"
+        android:title="   Create New Batch"
+        android:icon="@drawable/ic_admin" />
+
+    <item
+        android:id="@+id/nav_manage_staff"
+        android:title="   Manage Staff"
+        android:icon="@drawable/ic_staff" />
+
+
+
+    <item
+        android:id="@+id/nav_manage_studnets"
+        android:title="   Manage Students"
+        android:icon="@drawable/ic_student" />
+
+    <item
+        android:id="@+id/nav_manage_courses"
+        android:title="   Manage Courses"
+        android:icon="@drawable/ic_courses" />
+
+    <!-- Divider / App Settings Section -->
+    <item android:title="App Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_notifications"
+                android:title="   Notifications"
+                android:icon="@drawable/ic_notification" />
+
+            <item
+                android:id="@+id/nav_live_meetings"
+                android:title="   Live Meetings"
+                android:icon="@drawable/ic_live" />
+        </menu>
+    </item>
+
+    <!-- Account Section -->
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="   Logout"
+                android:icon="@drawable/ic_logout" />
+        </menu>
+    </item>
+
+</menu>

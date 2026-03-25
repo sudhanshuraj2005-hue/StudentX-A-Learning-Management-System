@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:cardBackgroundColor="#F8F9FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Subject Badge -->
+        <TextView
+            android:id="@+id/textSubject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_bg_material_light"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:text="Mathematics"
+            android:textColor="#3F51B5"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:elevation="2dp" />
+
+        <!-- Assignment Title -->
+        <TextView
+            android:id="@+id/textAssignmentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Trigonometry Assignment"
+            android:textColor="#1E1E1E"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Due Date + File Label -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Due Date -->
+            <TextView
+                android:id="@+id/textAssignmentDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Due: Jul 25"
+                android:textColor="#757575"
+                android:textSize="12sp" />
+
+            <!-- Open PDF Label -->
+            <TextView
+                android:id="@+id/textFileLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Open PDF"
+                android:textColor="@color/primary"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:paddingEnd="6dp" />
+
+            <!-- PDF Icon -->
+            <ImageView
+                android:id="@+id/btnViewAssignment"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_assignment"
+                android:contentDescription="Open Assignment"
+                android:tint="@color/primary" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Welcome Header -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hello, 👋"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:paddingVertical="12dp"/>
+
+
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/featuredViewPager"
+            android:layout_width="match_parent"
+            android:layout_height="270dp"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:overScrollMode="never" />
+
+        <!-- Section: My Enrolled Courses -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Enrolled Courses"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0B3C90"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerEnrolledCourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp"
+            android:clipToPadding="false"
+            android:scrollbars="vertical" />
+
+        <!-- Empty State Text -->
+        <TextView
+            android:id="@+id/tvNoEnrollments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😔 You haven’t enrolled in any courses yet.\n🚀 Explore and start learning today!"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:layout_marginTop="22dp"
+            android:lineSpacingExtra="4dp"
+            android:visibility="gone"
+            android:paddingHorizontal="16dp"/>
+
+
+
+            <com.google.android.material.card.MaterialCardView
+                xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginVertical="8dp"
+                app:cardElevation="2dp"
+                app:cardCornerRadius="8dp"
+                app:cardBackgroundColor="#E3F2FD"> <!-- Light blue background for emphasis -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical">
+
+                    <!-- Tip Icon (Consistent Size) -->
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:src="@drawable/ic_assignment"
+                        android:tint="#0B3C90"
+                        android:contentDescription="Pro Tip Icon"
+                        android:layout_marginEnd="12dp"/>
+
+                    <!-- Tip Text (Flexible Width, Theme-Aware Text Appearance) -->
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="✨ Wishing you a day filled with small wins and big smiles. Go make some magic happen!"
+                        android:textColor="#0B3C90"
+                        android:textAppearance="?attr/textAppearanceBodyMedium"
+                        android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+
+        <!-- Explore Button -->
+        <Button
+            android:id="@+id/exploreButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explore All Courses"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:layout_marginTop="34dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#0B3C90"
+            android:textColor="#FFFFFF"
+            android:paddingVertical="14dp"
+            android:clipToOutline="true"
+            android:stateListAnimator="@null"/>
+    </LinearLayout>
+</ScrollView>

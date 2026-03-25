@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6FA">
+
+    <!-- Toolbar with custom title -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#06183A"
+        android:elevation="4dp"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+        <!-- Custom title text -->
+        <TextView
+            android:id="@+id/toolbarTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📘 Enrolled Course"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_vertical" />
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Course Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/course_card_bg"
+                android:elevation="6dp"
+                android:padding="20dp"
+                android:layout_marginBottom="20dp">
+
+                <!-- 🔔 Status Header -->
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎉 Enrollment Successful!"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#27AE60"
+                    android:paddingBottom="16dp" />
+
+                <!-- Course Info -->
+                <TextView
+                    android:id="@+id/tvCourseTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Android Development Bootcamp"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#2C3E50"
+                    android:paddingBottom="12dp" />
+
+                <TextView
+                    android:id="@+id/tvCourseDomain"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📚 Domain: Mobile Apps"
+                    android:textSize="16sp"
+                    android:textColor="#34495E"
+                    android:paddingBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/tvCourseDuration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⏳ Duration: 6 Weeks"
+                    android:textSize="16sp"
+                    android:textColor="#34495E"
+                    android:paddingBottom="16dp" />
+
+                <!-- Student Info -->
+                <TextView
+                    android:id="@+id/tvStudentName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👤 Enrolled by: John Doe"
+                    android:textSize="16sp"
+                    android:textStyle="italic"
+                    android:textColor="#7F8C8D"
+                    android:paddingBottom="12dp" />
+
+                <!-- Motivation -->
+                <TextView
+                    android:id="@+id/tvMotivation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🚀 Your learning journey starts now!"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#2980B9"
+                    android:paddingBottom="12dp" />
+
+                <!-- Support -->
+                <TextView
+                    android:id="@+id/tvSupportInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="📞 +91 98765 43210\n✉ support@studentx.com\n🏫 StudentX Learning Hub"
+                    android:textSize="14sp"
+                    android:textColor="#636E72"
+                    android:paddingBottom="16dp" />
+
+            </LinearLayout>
+
+
+
+            <Button
+                android:id="@+id/btnBackDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="← Back to Dashboard"
+                android:backgroundTint="#2980B9"
+                android:textColor="@android:color/white"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

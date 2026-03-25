@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/internetBanner"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#D32F2F"
+    android:text="🔴 No Internet Connection"
+    android:textColor="#FFFFFF"
+    android:gravity="center"
+    android:padding="8dp"
+    android:visibility="gone"/>

@@ -1,0 +1,113 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Student Info Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            android:backgroundTint="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/tvStudentName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Student Name"
+                    android:textSize="24sp"
+                    android:textColor="#0B1D3F"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvStudentRoll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Roll No: 123"
+                    android:textSize="16sp"
+                    android:textColor="#616161"
+                    android:layout_marginTop="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvCourseTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Course: Android Development"
+                    android:textSize="16sp"
+                    android:textColor="#616161"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Action Buttons Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewAttendance"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📊 View Attendance"
+                android:textColor="#1976D2"
+                android:layout_marginBottom="12dp"
+                android:paddingVertical="14dp"
+                app:cornerRadius="12dp"
+                app:strokeColor="#1976D2"
+                app:strokeWidth="2dp"
+                android:backgroundTint="@android:color/white"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMarkAttendance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✅ Mark Attendance"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp"
+                android:paddingVertical="14dp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="#388E3C"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnProjects"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💻 Projects"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp"
+                android:paddingVertical="14dp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="#6D4C41"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPerformance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏆 Overall Performance"
+                android:textColor="#FFFFFF"
+                android:paddingVertical="14dp"
+                app:cornerRadius="12dp"
+                android:backgroundTint="#0288D1"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main Section -->
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/nav_students"
+        android:icon="@drawable/ic_students"
+        android:title="Manage Students" />
+
+    <item
+        android:id="@+id/nav_assignments"
+        android:icon="@drawable/ic_assignment"
+        android:title="Assignments" />
+
+
+
+    <item
+        android:id="@+id/nav_reports"
+        android:icon="@drawable/ic_mentor"
+        android:title="Manage Mentors" />
+
+
+    <item
+        android:id="@+id/nav_courses"
+        android:icon="@drawable/ic_courses"
+        android:title="Manage Courses" />
+
+    <!-- Divider / App Settings Section -->
+    <item android:title="App Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_notifications"
+                android:icon="@drawable/ic_notification"
+                android:title="Notifications" />
+
+            <item
+                android:id="@+id/nav_live"
+                android:icon="@drawable/ic_live"
+                android:title="Live Classes" />
+        </menu>
+    </item>
+
+    <!-- Divider / Account Section -->
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+
+</menu>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="290dp"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#39564F"
+    android:paddingTop="32dp"
+    android:paddingBottom="16dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <ImageView
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        android:src="@drawable/ait"
+        android:contentDescription="App Logo"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle_shape"
+        android:layout_marginTop="28dp"
+        android:padding="4dp"
+        android:elevation="4dp"
+        android:clipToOutline="true" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="      Ansh Infotech\nManagement System"
+        android:textColor="#F4F1F1"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:layout_marginTop="20dp"
+        android:letterSpacing="0.04" />
+</LinearLayout>

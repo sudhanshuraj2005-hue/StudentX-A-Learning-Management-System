@@ -1,0 +1,26 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer border -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF"/>
+            <stroke
+                android:width="6dp"
+                android:color="#DAA520"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+    <!-- Inner dashed border -->
+    <item android:top="12dp" android:left="12dp" android:right="12dp" android:bottom="12dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="2dp"
+                android:color="#B8860B"
+                android:dashWidth="12dp"
+                android:dashGap="6dp"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</layer-list>

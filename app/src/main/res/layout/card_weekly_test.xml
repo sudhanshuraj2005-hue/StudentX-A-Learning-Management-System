@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="310dp"
+    android:layout_height="200dp"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_white_rounded"
+    android:elevation="12dp"
+    android:padding="12dp"
+    android:layout_margin="8dp"
+    android:layout_marginEnd="20dp"
+    android:layout_marginBottom="16dp">
+
+    <!-- Card Title -->
+    <TextView
+        android:id="@+id/performanceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Performance Metrics"
+        android:textStyle="bold"
+        android:textColor="#0B3C90"
+        android:textSize="20sp"
+        android:letterSpacing="0.02"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Stats Grid -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true"
+        android:rowOrderPreserved="false">
+
+        <!-- Attendance -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="horizontal"
+            android:background="#E3F2FD"
+            android:padding="8dp"
+            android:layout_margin="4dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_assignment"
+                android:tint="#1976D2"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/attendanceStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Attendance: 18/20"
+                android:textSize="14sp"
+                android:textColor="#1976D2"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Assignments -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="horizontal"
+            android:background="#FFF3E0"
+            android:padding="8dp"
+            android:layout_margin="4dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_assignment"
+                android:tint="#FB8C00"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/assignmentStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Assignments: 4"
+                android:textSize="14sp"
+                android:textColor="#FB8C00"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Overall Performance -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:orientation="horizontal"
+            android:background="#E8F5E9"
+            android:padding="8dp"
+            android:layout_margin="4dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_profile"
+                android:tint="#388E3C"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/overallPerformance"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Performance: 95%"
+                android:textSize="14sp"
+                android:textColor="#388E3C"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+    <!-- Grade -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:orientation="horizontal"
+        android:background="#F3E5F5"
+    android:layout_margin="4dp"
+    android:gravity="center_vertical">
+
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_courses"
+    android:tint="#8E24AA"
+    android:layout_margin="8dp"/>
+
+    <TextView
+        android:id="@+id/studentGrade"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_margin="9dp"
+        android:text="Grade:\n A"
+        android:textSize="14sp"
+        android:textColor="#8E24AA"
+        android:textStyle="bold"/>
+</LinearLayout>
+
+    </GridLayout>
+</LinearLayout>

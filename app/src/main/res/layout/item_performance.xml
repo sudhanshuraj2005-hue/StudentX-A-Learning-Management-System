@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    card_view:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Course Title -->
+        <TextView
+            android:id="@+id/tvCourseTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course Title"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#212121"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Punctuality -->
+        <TextView
+            android:id="@+id/tvPunctuality"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Punctuality: "
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Assignment -->
+        <TextView
+            android:id="@+id/tvAssignment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Assignment: "
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Attendance -->
+        <TextView
+            android:id="@+id/tvAttendance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Attendance: "
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Behavior -->
+        <TextView
+            android:id="@+id/tvBehavior"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Behavior: "
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Overall Performance -->
+        <TextView
+            android:id="@+id/tvOverall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Overall: "
+            android:textColor="#424242"
+            android:layout_marginBottom="0dp"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

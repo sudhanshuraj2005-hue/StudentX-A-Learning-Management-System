@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_translucent">#332196F3</color>
+    <color name="teal_700">#008577</color>
+    <color name="teal_900">#00574B</color>
+    <color name="splash_background">#004D40</color>
+    <color name="login_top_bar">#00796B</color>
+    <color name="role_top_bar">#7FABC3</color>
+    <color name="admin_top">#6E99C8</color>
+    <color name="staff_dash">#507CDB</color>
+
+    <color name="mentor_main_color">#2C4365</color>
+
+    <!-- Theme-aware colors -->
+    <color name="text_primary">#1E1E1E</color>
+    <color name="text_secondary">#5E5E5E</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="top_appbar">#06183A</color>
+    <color name="top_announcement_bar">#E1ECF5</color>
+
+    <color name="gray_700">#616161</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="colorAccent">#FF5722</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+
+    <color name="gray">#757575</color>
+    <color name="light_gray">#DDDDDD</color>
+    <color name="primary">#0B3C90</color>
+    <color name="chip_bg">#EAF0FF</color>
+    <color name="chip_border">#0B3C90</color>
+<!-- white for unread -->
+    <color name="unread_background">#FFFFFF</color> <!-- White for unread -->
+    <color name="read_background">#F0F0F0</color>   <!-- Light gray for read -->
+    <color name="notification_title_color">#0B3C90</color>
+    <color name="notification_message_color">#333333</color>
+    <color name="notification_time_color">#999999</color>
+
+    <color name="dark_gray">#444444</color>
+
+
+</resources>
+

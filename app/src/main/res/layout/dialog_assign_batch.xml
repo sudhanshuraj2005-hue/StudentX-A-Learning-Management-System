@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Dialog Title -->
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Batch"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"/>
+
+    <!-- RecyclerView for batches -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerBatches"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"/>
+
+    <!-- TextView if no batches are available -->
+    <TextView
+        android:id="@+id/tvNoBatches"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No batches available"
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:paddingTop="12dp"
+        android:visibility="gone"/>
+</LinearLayout>

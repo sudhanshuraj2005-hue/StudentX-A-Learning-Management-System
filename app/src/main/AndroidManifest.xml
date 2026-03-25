@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.studentx">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" tools:targetApi="33" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <!-- Foreground service permissions -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+
+    <application
+        android:name=".StudentXApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudentX"
+        tools:targetApi="31">
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+
+
+
+        <!-- Activities -->
+
+        <activity android:name=".NotificationSuccess" />
+
+
+        <activity android:name=".PasswordCreation" android:exported="false" />
+
+        <activity android:name=".CourseDetailActivity" android:exported="false" />
+        <activity android:name=".RecommendedCourseDetailActivity" android:exported="false"/>
+        <activity android:name=".StudentDetailsActivity" android:exported="false"/>
+        <activity android:name=".PaymentActivity" android:exported="false"/>
+        <activity android:name=".SignupChoiceActivity" android:exported="false" />
+        <activity android:name=".SignupActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+
+        <activity android:name=".NotificationActivity" />
+        <activity android:name=".AllSubjectsActivity" />
+        <activity android:name=".WebViewActivity" />
+        <activity android:name=".OngoingClassDetailActivity" />
+        <activity android:name=".CreateGroupActivity"/>
+        <activity android:name=".JoinGroupActivity"/>
+        <activity android:name=".GroupChatActivity"/>
+        <activity android:name=".StudentGroupsActivity" />
+
+
+        <activity android:name=".SearchActivity" />
+        <activity android:name=".NoInternetActivity" />
+        <activity android:name=".AdminVerificationActivity"/>
+        <activity android:name=".MentorViewTasksActivity"/>
+
+        <activity android:name=".AnnouncementDetailActivity"/>
+        <activity android:name=".EnrolledCourseActivity" />
+
+        <activity android:name=".MainActivity" />
+
+        <activity android:name=".MentorVerificationActivity"/>
+        <activity android:name=".StudentInfoActivity" />
+        <activity android:name=".EditProfileActivity"/>
+        <activity android:name=".StudentAssignmentsActivity"/>
+        <activity android:name=".AffiliationsActivity"/>
+        <activity android:name=".AddMentorActivity"/>
+        <activity android:name=".VerificationActivity"/>
+        <activity android:name=".StudentPerformanceActivity"/>
+        <activity android:name=".EnrolledCourseDetailActivity"/>
+        <activity android:name=".AdminCreateStudentActivity"/>
+        <activity android:name=".ManageStudentsActivity"/>
+        <activity android:name=".AddNewStudentActivity"/>
+        <activity android:name=".SelectDomainActivity"/>
+        <activity android:name=".AddMaterialActivity"/>
+        <activity android:name=".DeleteStudentActivity"/>
+        <activity android:name=".QuizListActivity"/>
+        <activity android:name=".MentorDashboardActivity"/>
+        <activity android:name=".SuccessActivity"/>
+        <activity android:name=".QuizActivity"/>
+        <activity android:name=".OfflineEnrolledActivity"/>
+        <activity android:name=".ViewMaterialsActivity"/>
+        <activity android:name=".ManageMentorsActivity"/>
+        <activity android:name=".AttendanceDetailActivity"/>
+        <activity android:name=".ViewAllMentorsActivity"/>
+        <activity android:name=".ResultActivity"/>
+        <activity android:name=".CertificateActivity"/>
+        <activity android:name=".InternshipActivity"/>
+       <activity android:name=".AssignTaskActivity"/>
+        <activity android:name=".ViewTasksActivity"/>
+        <activity android:name=".ManageAdminOptionsActivity"/>
+        <activity android:name=".ViewAdminsActivity"/>
+        <activity android:name=".AddAdminActivity"/>
+        <activity android:name=".QuizQuestionsActivity"/>
+        <activity android:name=".ApplyInternshipActivity"/>
+        <activity android:name=".ContactUsActivity"/>
+        <activity android:name=".CompanyProfileActivity"/>
+        <activity android:name=".UnassignedStudentsActivity"/>
+        <activity android:name=".RoleSelectionActivity"/>
+        <activity android:name=".ViewAssignmentsActivity"/>
+        <activity android:name=".DeleteAssignmentActivity"/>
+        <activity android:name=".DeveloperProfileActivity"/>
+
+        <activity android:name=".MentorScheduleOptionsActivity"/>
+        <activity android:name=".AddLiveClassActivity"/>
+        <activity android:name=".ViewLiveClassesActivity"/>
+        <activity android:name=".MentorProgressActivity"/>
+        <activity android:name=".SearchStudentActivity"/>
+        <activity android:name=".SettingsActivity"/>
+        <activity android:name=".MentorHomeActivity"/>
+     <activity android:name=".PrivacyPolicyActivity"/>
+        <activity android:name=".AddCourseActivity"/>
+        <activity android:name=".TermsAndConditionsActivity"/>
+        <activity android:name=".CreateBatchActivity"/>
+        <activity android:name=".MentorLoginActivity"/>
+        <activity android:name=".StudentOptionsActivity"/>
+        <activity android:name=".ManageCoursesActivity"/>
+        <activity android:name=".ViewAttendanceActivity"/>
+       <activity android:name=".MentorProfileActivity"/>
+        <activity android:name=".MentorAssignmentOptionsActivity"/>
+        <activity android:name=".AddAssignmentActivity"/>
+        <activity android:name=".MarkAttendanceActivity"/>
+        <activity android:name=".UpdatePerformanceActivity"/>
+        <activity android:name=".ViewPerformanceActivity"/>
+        <activity android:name=".UpdateProjectActivity"/>
+        <activity android:name=".AdminDashboardActivity"/>
+        <activity android:name=".ViewProjectActivity"/>
+        <activity android:name=".DeleteCourseActivity"/>
+        <activity android:name=".NotificationHubActivity"/>
+        <activity android:name=".AddStaffActivity"/>
+        <activity android:name=".AssignStaffTaskActivity"/>
+        <activity android:name=".ViewStaffTasksActivity"/>
+        <activity android:name=".AdminStaffLoginActivity"/>
+        <activity android:name=".NewNotificationActivity"/>
+        <activity android:name=".DeleteNotificationsActivity"/>
+        <activity android:name=".AdminStaffDashboardActivity"/>
+        <activity android:name=".ManageStaffActivity"/>
+        <activity android:name=".StudentProjectsActivity"/>
+        <activity android:name=".ViewAllStaffActivity"/>
+        <activity android:name=".RecruitmentProcessActivity"/>
+        <activity android:name=".BatchStudentsActivity"/>
+        <activity android:name=".AdminLoginActivity"/>
+        <activity android:name=".BatchListActivity"/>
+        <activity android:name=".AboutInstituteActivity"
+            android:label="About Institute" />
+
+        <activity android:name=".FullScreenImageActivity"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <!-- Launcher -->
+        <activity
+            android:name=".splash"
+            android:exported="true"
+            android:theme="@style/SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+        <!-- Firebase Messaging -->
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".NotificationService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+
+    </application>
+</manifest>

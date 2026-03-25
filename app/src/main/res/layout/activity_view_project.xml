@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Top App Bar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#DAE4EF"
+    android:titleTextColor="#FFFFFF"
+    android:elevation="4dp" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/tvViewProjectTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Project Details"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp"
+                android:textColor="#212121"/>
+
+            <!-- Project Name -->
+            <TextView
+                android:id="@+id/tvProjectName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Project Name: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Technologies Used -->
+            <TextView
+                android:id="@+id/tvTechnologies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Technologies Used: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Project Status -->
+            <TextView
+                android:id="@+id/tvProjectStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Project Status: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Deadline -->
+            <TextView
+                android:id="@+id/tvDeadline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Deadline: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Remarks -->
+            <TextView
+                android:id="@+id/tvRemarks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remarks: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Project Description -->
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description: "
+                android:textSize="16sp"
+                android:textColor="#424242"
+                android:layout_marginBottom="16dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

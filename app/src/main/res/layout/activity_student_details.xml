@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F9F9F9">
+
+    <!-- Modern Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#06183A"
+        android:elevation="4dp"
+        app:title="Student Enrollment"
+        app:titleTextColor="@android:color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:contentInsetStart="0dp"
+        app:contentInsetEnd="0dp"
+        app:contentInsetLeft="0dp"
+        app:contentInsetRight="0dp"/>
+
+    <!-- Scrollable Form -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Personal Info Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PERSONAL INFORMATION"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Full Name -->
+            <EditText
+                android:id="@+id/edtName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Full Name"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:inputType="textPersonName"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"/>
+
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"/>
+
+            <!-- Phone -->
+            <EditText
+                android:id="@+id/edtPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Phone Number"
+                android:inputType="phone"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"/>
+
+
+            <!-- Academic Info Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ACADEMIC INFORMATION"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- College Name -->
+            <EditText
+                android:id="@+id/edtCollege"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="College Name"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:inputType="textCapWords"
+                android:scrollHorizontally="false"
+                android:singleLine="false"
+                android:ellipsize="none"
+                android:gravity="top|start"
+                android:minLines="2"
+                android:maxLines="4"/>
+
+
+            <!-- Roll Number -->
+            <EditText
+                android:id="@+id/edtRollNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Roll Number"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:inputType="text"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"/>
+
+
+            <EditText
+                android:id="@+id/edtCourse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Course"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="16dp"
+                android:textSize="16sp"
+                android:inputType="textCapWords"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:gravity="center_vertical|start"/>
+
+            <EditText
+                android:id="@+id/edtAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Address"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="20dp"
+                android:textSize="16sp"
+                android:inputType="textPostalAddress"
+                android:singleLine="false"
+                android:ellipsize="none"
+                android:gravity="top|start"
+                android:minLines="2"
+                android:maxLines="4"/>
+            <EditText
+                android:id="@+id/edtDomain"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Domain of Training"
+                android:padding="16dp"
+                android:background="@drawable/edittext_background"
+                android:layout_marginBottom="20dp"
+                android:textSize="16sp"
+                android:inputType="textPostalAddress"
+                android:singleLine="false"
+                android:ellipsize="none"
+                android:gravity="top|start"
+                android:minLines="2"
+                android:maxLines="4"/>
+
+            <!-- Course Duration -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select Course Duration"
+                android:textSize="14sp"
+                android:textColor="#000000"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="4dp"
+                android:textStyle="bold"/>
+
+            <Spinner
+                android:id="@+id/spinnerCourseDuration"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"/>
+
+
+
+            <!-- Student Proceed Button -->
+            <Button
+                android:id="@+id/btnProceed"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="STUDENT - PROCEED TO PAYMENT"
+                android:textColor="@android:color/white"
+                android:textAllCaps="true"
+                android:textStyle="bold"
+                android:backgroundTint="#1E88E5"
+                android:layout_marginBottom="16dp"
+                android:layout_marginTop="8dp"
+                android:padding="12dp"
+
+                android:elevation="4dp"/>
+
+
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
